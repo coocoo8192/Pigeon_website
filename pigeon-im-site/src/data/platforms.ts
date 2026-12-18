@@ -63,10 +63,10 @@ export const platforms: PlatformInfo[] = [
     id: 'windows',
     label: 'Windows',
     shortLabel: 'Windows',
-    version: '1.0.27',
+    version: '1.0.28',
     releaseDate: 'Setup',
     downloadLabel: 'Windows Download',
-    downloadUrl: 'https://s3.mechat.pro/setup/win/PigeonChat_Setup_1.0.27.exe',
+    downloadUrl: 'https://s3.mechat.pro/setup/win/PigeonChat_Setup_1.0.28.exe',
     updateNotes: ['Windows desktop installer'],
   },
 ]
