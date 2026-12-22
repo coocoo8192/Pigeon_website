@@ -11,15 +11,15 @@ export function Header() {
   }, [location.pathname, location.hash])
 
   return (
-    <header className="relative z-50 w-full px-3 pt-3 sm:px-5">
-      <nav className="glass-nav mx-auto flex h-[68px] max-w-6xl items-center justify-between rounded-2xl px-4 sm:px-6">
-        <Link to="/" className="flex shrink-0 items-center gap-3">
+    <header className="relative z-50 w-full px-3 pt-[max(0.75rem,env(safe-area-inset-top,0px))] sm:px-5">
+      <nav className="glass-nav mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-2 rounded-2xl px-3 sm:px-6">
+        <Link to="/" className="flex min-w-0 shrink items-center gap-2 sm:gap-3">
           <img
             src="/logo.png"
             alt="PigeonNest"
-            className="h-12 w-12 rounded-xl object-contain sm:h-14 sm:w-14"
+            className="h-12 w-12 shrink-0 rounded-xl object-contain sm:h-14 sm:w-14"
           />
-          <span className="text-xl font-semibold tracking-tight text-[#3a3a3a] sm:text-2xl">
+          <span className="truncate text-xl font-semibold tracking-tight text-[#3a3a3a] sm:text-2xl">
             PigeonNest
           </span>
         </Link>
@@ -36,7 +36,7 @@ export function Header() {
 
         <button
           type="button"
-          className="rounded-md p-2 text-[#3a3a3a] xl:hidden"
+          className="inline-flex min-h-11 min-w-11 shrink-0 items-center justify-center rounded-md p-2 text-[#3a3a3a] xl:hidden"
           aria-label="Menu"
           aria-expanded={open}
           onClick={() => setOpen((v) => !v)}

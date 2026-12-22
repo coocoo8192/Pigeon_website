@@ -1,6 +1,6 @@
 export function Footer() {
   return (
-    <footer className="relative z-30 shrink-0 px-4 pb-12 pt-8 text-center text-[11px] leading-relaxed text-white/45 sm:pb-14 sm:pt-10 sm:text-xs">
+    <footer className="relative z-30 shrink-0 px-4 pb-[max(3rem,env(safe-area-inset-bottom,0px)+1.5rem)] pt-8 text-center text-[11px] leading-relaxed text-white/45 sm:pb-14 sm:pt-10 sm:text-xs">
       <div className="mx-auto max-w-3xl space-y-2 text-white/45">
         <p>Pigeon Nest Information Technology LLC SOC</p>
         <p>

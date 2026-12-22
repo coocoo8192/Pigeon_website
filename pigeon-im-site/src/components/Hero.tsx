@@ -13,7 +13,7 @@ export function Hero({ platform, showQr, onToggleQr }: HeroProps) {
   const canShowQr = QR_PLATFORMS.has(platform.id)
 
   return (
-    <section className="relative flex flex-col items-center px-4 pt-14 pb-3 text-center sm:pt-20 sm:pb-4">
+    <section className="relative flex flex-col items-center px-4 pt-8 pb-3 text-center sm:pt-20 sm:pb-4">
       <div className="flex w-full flex-col items-center">
         <div className={canShowQr && showQr ? 'h-2' : 'h-8 sm:h-14'} />
 
@@ -29,7 +29,7 @@ export function Hero({ platform, showQr, onToggleQr }: HeroProps) {
             href={platform.downloadUrl}
             target="_blank"
             rel="noreferrer noopener"
-            className="glass-btn-strong inline-flex min-w-[15.5rem] items-center justify-center rounded-full px-8 py-3.5 text-base font-semibold"
+            className="glass-btn-strong inline-flex w-full max-w-[20rem] min-w-0 items-center justify-center rounded-full px-6 py-3.5 text-base font-semibold sm:w-auto sm:min-w-[15.5rem] sm:px-8"
             onClick={(e) => {
               if (canShowQr) {
                 e.preventDefault()
@@ -49,7 +49,7 @@ export function Hero({ platform, showQr, onToggleQr }: HeroProps) {
 
         <div
           className={`relative mt-3 w-full max-w-md shrink-0 sm:mt-4 ${
-            canShowQr && showQr ? '' : 'h-[6.25rem]'
+            canShowQr && showQr ? '' : 'min-h-[6.25rem]'
           }`}
         >
           {canShowQr && showQr ? (
@@ -62,7 +62,7 @@ export function Hero({ platform, showQr, onToggleQr }: HeroProps) {
                 className="h-28 w-28 rounded-lg bg-white p-1 sm:h-[140px] sm:w-[140px]"
               />
               <p className="text-sm text-white/85">{platform.qrHint}</p>
-              <div className="flex items-center gap-2">
+              <div className="flex flex-wrap items-center justify-center gap-2">
                 <a
                   href={platform.downloadUrl}
                   target="_blank"
