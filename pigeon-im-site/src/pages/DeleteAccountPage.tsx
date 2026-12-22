@@ -240,7 +240,7 @@ export function DeleteAccountPage() {
               spellCheck={false}
               placeholder="word1 word2 word3 ..."
               onChange={(event) => setMnemonic(event.target.value)}
-              className="min-h-24 w-full resize-y rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-base text-white outline-none placeholder:text-white/35 focus:border-white/45"
+              className="min-h-24 w-full resize-y rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-white outline-none placeholder:text-white/35 focus:border-white/45"
             />
           </Field>
         )}
@@ -259,7 +259,7 @@ export function DeleteAccountPage() {
               spellCheck={false}
               placeholder="64 hexadecimal characters"
               onChange={(event) => setPrivateKey(event.target.value)}
-              className="w-full rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-base text-white outline-none placeholder:text-white/35 focus:border-white/45"
+              className="w-full rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-white outline-none placeholder:text-white/35 focus:border-white/45"
             />
           </Field>
         )}
@@ -315,7 +315,7 @@ export function DeleteAccountPage() {
             disabled={busy}
             placeholder="6-digit user ID"
             onChange={(event) => setUserId(event.target.value.replace(/\D/g, '').slice(0, 6))}
-            className="w-full rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-base text-white outline-none placeholder:text-white/35 focus:border-white/45"
+            className="w-full rounded-xl border border-white/20 bg-white/10 px-3 py-2 text-white outline-none placeholder:text-white/35 focus:border-white/45"
           />
         </Field>
 
@@ -382,7 +382,7 @@ export function DeleteAccountPage() {
             Once deleted, the data related to your account will be permanently deleted and cannot
             be restored.
           </p>
-          <div className="mt-6 flex flex-wrap justify-end gap-3">
+          <div className="mt-6 flex justify-end gap-3">
             <button
               type="button"
               className="glass-btn rounded-xl px-4 py-2 text-sm font-semibold"
@@ -455,14 +455,12 @@ function Modal({
 }) {
   return (
     <div
-      className="fixed inset-0 z-[80] flex items-center justify-center bg-black/55 px-4 pb-[env(safe-area-inset-bottom,0px)] pt-[env(safe-area-inset-top,0px)]"
+      className="fixed inset-0 z-[80] flex items-center justify-center bg-black/55 px-4"
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}
     >
-      <div className="dialog-panel glass w-full max-w-md rounded-2xl p-5 shadow-2xl">
-        {children}
-      </div>
+      <div className="glass w-full max-w-md rounded-2xl p-5 shadow-2xl">{children}</div>
     </div>
   )
 }

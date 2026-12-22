@@ -11,11 +11,11 @@ export function Layout() {
   }, [pathname, hash])
 
   return (
-    <div className="site-shell relative flex flex-col overflow-x-hidden">
+    <div className="relative flex min-h-svh flex-col">
       <VideoBackground />
-      <div className="relative flex min-w-0 flex-1 flex-col">
+      <div className="relative flex flex-1 flex-col">
         <Header />
-        <main className="flex min-w-0 flex-1 flex-col">
+        <main className="flex flex-1 flex-col">
           <Outlet />
         </main>
         <Footer />
