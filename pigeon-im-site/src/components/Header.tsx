@@ -11,7 +11,7 @@ export function Header() {
   }, [location.pathname, location.hash])
 
   return (
-    <header className="site-header relative z-50 w-full px-3 sm:px-5">
+    <header className="relative z-50 w-full px-3 pt-[max(0.75rem,env(safe-area-inset-top,0px))] sm:px-5">
       <nav className="glass-nav mx-auto flex h-[68px] max-w-6xl items-center justify-between gap-2 rounded-2xl px-3 sm:px-6">
         <Link to="/" className="flex min-w-0 shrink items-center gap-2 sm:gap-3">
           <img
@@ -52,7 +52,7 @@ export function Header() {
       </nav>
 
       {open && (
-        <div className="glass-nav absolute inset-x-3 top-full z-50 mx-auto mt-2 max-w-6xl rounded-2xl p-2 sm:inset-x-5 xl:hidden">
+        <div className="glass-nav absolute left-3 right-3 top-[80px] z-50 mx-auto max-w-6xl rounded-2xl p-2 sm:left-5 sm:right-5 xl:hidden">
           <ul className="flex flex-col text-sm">
             {navItems.map((item) => (
               <li key={item.label}>

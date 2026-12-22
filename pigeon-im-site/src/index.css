@@ -17,7 +17,6 @@ body,
 }
 
 html {
-  overflow-x: hidden;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   color-scheme: dark;
@@ -27,7 +26,6 @@ body {
   font-family: var(--font-sans);
   overflow-x: hidden;
   overflow-wrap: break-word;
-  overscroll-behavior-x: none;
 }
 
 img {
@@ -72,63 +70,6 @@ button:focus-visible,
   min-height: 100dvh;
   padding-left: env(safe-area-inset-left, 0px);
   padding-right: env(safe-area-inset-right, 0px);
-}
-
-.site-header {
-  padding-top: max(0.75rem, env(safe-area-inset-top, 0px));
-}
-
-.site-footer {
-  padding-bottom: max(3rem, calc(env(safe-area-inset-bottom, 0px) + 1.5rem));
-}
-
-@media (min-width: 640px) {
-  .site-footer {
-    padding-bottom: max(3.5rem, calc(env(safe-area-inset-bottom, 0px) + 1.5rem));
-  }
-}
-
-/* Phone landscape / short windows: keep hero compact. Width-only sm:pt-20
-   otherwise eats most of a 375–440px-tall iPhone landscape viewport. */
-.hero-block {
-  padding-top: 2rem;
-  padding-bottom: 0.75rem;
-}
-
-.hero-spacer {
-  height: 2rem;
-}
-
-.hero-spacer-qr {
-  height: 0.5rem;
-}
-
-@media (min-width: 640px) {
-  .hero-block {
-    padding-top: 5rem;
-    padding-bottom: 1rem;
-  }
-
-  .hero-spacer {
-    height: 3.5rem;
-  }
-}
-
-@media (max-height: 520px) {
-  .hero-block {
-    padding-top: 1.25rem;
-    padding-bottom: 0.5rem;
-  }
-
-  .hero-spacer,
-  .hero-spacer-qr {
-    height: 0.5rem;
-  }
-}
-
-.dialog-overlay {
-  padding-top: env(safe-area-inset-top, 0px);
-  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 .dialog-panel {
