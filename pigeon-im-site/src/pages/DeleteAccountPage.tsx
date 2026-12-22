@@ -455,7 +455,7 @@ function Modal({
 }) {
   return (
     <div
-      className="fixed inset-0 z-[80] flex items-center justify-center bg-black/55 px-4 pb-[env(safe-area-inset-bottom,0px)] pt-[env(safe-area-inset-top,0px)]"
+      className="dialog-overlay fixed inset-0 z-[80] flex items-center justify-center bg-black/55 px-4"
       onClick={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}

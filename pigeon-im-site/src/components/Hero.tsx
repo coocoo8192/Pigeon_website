@@ -13,9 +13,9 @@ export function Hero({ platform, showQr, onToggleQr }: HeroProps) {
   const canShowQr = QR_PLATFORMS.has(platform.id)
 
   return (
-    <section className="relative flex flex-col items-center px-4 pt-8 pb-3 text-center sm:pt-20 sm:pb-4">
+    <section className="hero-block relative flex flex-col items-center px-4 text-center">
       <div className="flex w-full flex-col items-center">
-        <div className={canShowQr && showQr ? 'h-2' : 'h-8 sm:h-14'} />
+        <div className={canShowQr && showQr ? 'hero-spacer-qr' : 'hero-spacer'} />
 
         <div className="w-full max-w-3xl shrink-0">
           <h1 className="mb-2 text-3xl font-bold tracking-tight text-white drop-shadow-sm sm:text-4xl md:text-5xl">

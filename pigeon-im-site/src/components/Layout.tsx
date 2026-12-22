@@ -11,7 +11,7 @@ export function Layout() {
   }, [pathname, hash])
 
   return (
-    <div className="site-shell relative flex flex-col overflow-x-hidden">
+    <div className="site-shell relative flex flex-col">
       <VideoBackground />
       <div className="relative flex min-w-0 flex-1 flex-col">
         <Header />
